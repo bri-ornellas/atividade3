@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(215, 71, 71);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+h1 {
+    color: rgb(49, 200, 29);
+    display: inline;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h2 {
+    background-color: yellow;
+    border-radius: 30px;
+}
+
+header {
+    width: 100%;
+    height: 300px;
+}
+
+main {
+    background-color: antiquewhite;
+    text-align: center;
+    width: 90%;
+    margin-left: 5%;
+
+}
+
+footer {
+    background-color: cyan;
+    width: 90%;
+    margin-left: 5%;
+    text-align: center;
+    margin-top:20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+footer p {
+    font-size: 20px;
+    border-style: groove;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 10px;
+}
+
+footer:hover{
+    background-color: a
+}
+
+img {
+    display: inline;
+    border-radius: 50%;
+}
+
+main:hover{
+    background-image: url("https://i.pinimg.com/474x/9c/23/e6/9c23e604d41b0e217c65b258c086768a.jpg");
+    background-position: center;
+    background-size: contain;
+    border-radius: 30px;
+}
+
+li {
+    display: inline;
+}
+
+nav {
+    background-color: rgb(107, 14, 184);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 100px;
+    border-radius: 30px;
+}
+
+nav a {
+    color: bisque;
+    font-weight: 900;
+}
+
+nav ol {
+    padding-top: 40px;
+}
+
+nav ol li:hover {
+    background-color: blue;
+    font-size: 20px;
+    border-color: yellow;
+    border-style: double;
+}
+
+nav ol li {
+    border-style: solid;
+    padding: 10px;
+    margin: 10px;
+    background-color: brown;
+    border-radius: 30px;
+}
+
+#topo {
+    text-align: center;
+    width: 90%;
+    background-color: brown;
+    margin: 0 auto;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+#prato_dia table {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ28C9zEp7ZaaDwdoupLYJYogbBLdJlFClMpEmpsDKIK_o0u4D6BmtwqTzllYDzPbflYJXLSX0eogNyEsIIaAOKDWFCq4yg4imnPsHz9FYsfg&s=10");
+    background-repeat: repeat;
+    background-size: 10%;
+}
+
+p {
+    /* border-style: solid; */
+    padding-top: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    text-align: justify;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+
+/* margin-left:5%;
+    margin-top:20px; */
